@@ -1,1 +1,1 @@
-Welcome to the taHome wiki!
+Yes, but tierApi/taHome is a public repository.
